@@ -1,0 +1,81 @@
+body{
+    background-color:bisque;
+    padding: 0;
+    margin: 0;
+
+}
+
+
+#MainHeading{
+text-align: center;
+color:black;
+font-family: sans-serif;
+background-color:blanchedalmond;
+background-size: 60%;
+padding: 20px;
+}
+#Australia{
+    color:darkblue;
+    font-style:initial;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: 300;
+    font-size: medium;
+    background-color: darkgray;
+    padding: 15px;
+}
+.Desc{
+    color: darkred;
+    font-family: sans-serif;
+    font-style: italic;
+    text-align: left;
+    padding: 5px;
+}
+a:link{
+    color: black;
+}
+a:hover{
+    color: red;
+}
+a:active{
+    color: grey;
+}
+#London{
+    color:darkblue;
+    font-style:initial;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: 300;
+    font-size: medium;
+    background-color: darkgray;
+    padding: 15px; 
+}
+#MagicalKenya{
+     color:darkblue;
+    font-style:initial;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: 300;
+    font-size: medium;
+    background-color: darkgray;
+    padding: 15px;
+}
+
+.image{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.image img{
+    width: 350px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.link{
+    margin: 20px;
+    padding: 10px;
+}
+
+
